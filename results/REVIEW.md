@@ -1,6 +1,6 @@
 # Lab review — is anything beating the market?
 
-Generated 2026-12-01 · 1766 settled paper trades over 67 sessions (2026-08-24 → 2026-11-30) · 1766 SPY-adjusted.
+Generated 2026-12-01 · 1767 settled paper trades over 68 sessions (2026-08-24 → 2026-12-01) · 1767 SPY-adjusted.
 
 **SPY-adjusted** = the trade's P&L plus an opposite, beta-weighted SPY position held for the same minutes, minus that hedge's slippage. It removes the market's intraday drift, which raw P&L can't tell apart from skill (in Sep–Oct 2026 SPY fell intraday on 27 of 43 days, so shorts looked profitable and longs looked broken).
 
@@ -22,13 +22,13 @@ Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-ad
 | ema_crossover | 94 | $-2.74 | $-15.04 | $-30.32 to $+0.47 | no evidence of edge |
 | squeeze_breakout | 59 | $-6.44 | $-7.40 | $-26.13 to $+11.36 | no evidence of edge |
 | news_momentum | 35 | $-46.26 | $-57.21 | $-150.82 to $+13.10 | no evidence of edge |
-| gap_and_go | 13 | $+80.43 | $-24.67 | $-84.46 to $+38.86 | too few trades |
+| gap_and_go | 14 | $+65.66 | $-27.47 | $-83.19 to $+31.14 | too few trades |
 
 ## Paper trading, by side
 
 | side | trades | raw $/trade | SPY-adjusted $/trade | 95% range | verdict |
 |---|---|---|---|---|---|
-| long | 885 | $-20.61 | $-27.88 | $-37.27 to $-18.76 | loses beyond the market |
+| long | 886 | $-20.73 | $-27.92 | $-37.02 to $-18.68 | loses beyond the market |
 | short | 881 | $+17.85 | $-8.22 | $-15.49 to $-0.96 | loses beyond the market |
 
 ## Paper trading, by symbol
@@ -36,7 +36,7 @@ Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-ad
 | symbol | trades | raw $/trade | SPY-adjusted $/trade | 95% range | verdict |
 |---|---|---|---|---|---|
 | COIN | 249 | $-7.84 | $-40.15 | $-62.45 to $-17.68 | loses beyond the market |
-| NVDA | 231 | $+16.69 | $-13.57 | $-36.45 to $+5.94 | no evidence of edge |
+| NVDA | 232 | $+16.08 | $-13.79 | $-36.41 to $+4.60 | no evidence of edge |
 | TSLA | 217 | $-9.19 | $-24.02 | $-35.96 to $-12.50 | loses beyond the market |
 | AMD | 150 | $-16.20 | $-20.93 | $-36.17 to $-6.15 | loses beyond the market |
 | MSTR | 143 | $+3.95 | $-30.67 | $-60.59 to $-0.24 | loses beyond the market |
