@@ -1,21 +1,21 @@
 # Parameter tuning — train/test split
 
-Generated 2026-11-07 · optimized on the first **36 sessions**
-(before 2026-10-06), validated on the held-out **24 sessions** · objective:
+Generated 2026-12-05 · optimized on the first **36 sessions**
+(before 2026-11-02), validated on the held-out **24 sessions** · objective:
 **SPY-adjusted expectancy per trade** (P&L net of a beta-weighted SPY hedge — raw P&L rewards whatever direction the market drifted; never win rate) · parameter sets with fewer
 than 20 train trades are discarded as noise.
 
 | strategy | best params (train) | train exp./trade | test exp./trade | test exp. (defaults) | test trades | test win rate | test P&L |
 |---|---|---|---|---|---|---|---|
-| Gap & Go | n/a (too few trades) | — | — | $+42.15 | 2 | — | — |
-| Opening Range Breakout | {'range_bars': 6, 'target_r': 1.5, 'stop_at_mid': False} | $-17.52 | $-20.97 | $-19.73 | 176 | 46.6% | $-2,153 |
-| VWAP Pullback | {'target_r': 1.5, 'stop_buffer': 0.997} | $-20.34 | $-4.44 | $-3.18 | 281 | 44.1% | $+299 |
-| EMA 9/20 Crossover | {'fast': 5, 'slow': 20, 'stop_bars': 5} | $-14.04 | $-13.97 | $-13.83 | 283 | 23.0% | $-3,681 |
-| RSI(2) Reversion | {'entry_level': 5.0, 'exit_level': 70.0, 'stop_pct': 0.01} | $-11.80 | $-10.12 | $-10.92 | 192 | 51.0% | $-997 |
-| News Momentum | {'window_min': 60, 'vol_mult': 1.2, 'target_r': 1.5} | $-12.49 | $-14.50 | $-19.52 | 99 | 34.3% | $-1,446 |
-| Squeeze Breakout | {'bw_lookback': 12, 'target_r': 1.5} | $-18.56 | $-11.18 | $-11.06 | 179 | 36.3% | $-1,479 |
-| High-Break ATR Trail | {'window_bars': 6, 'trail_atr_mult': 3.0} | $-17.69 | $-20.65 | $-19.27 | 202 | 44.6% | $-2,500 |
-| AR Forecast | {'lags': 6, 'horizon': 6, 'threshold': 0.002} | $-8.99 | $-15.47 | $-15.71 | 166 | 36.1% | $-2,398 |
+| Gap & Go | n/a (too few trades) | — | — | $-51.98 | 3 | — | — |
+| Opening Range Breakout | {'range_bars': 3, 'target_r': 1.5, 'stop_at_mid': False} | $-17.12 | $-22.83 | $-25.54 | 200 | 45.0% | $-881 |
+| VWAP Pullback | {'target_r': 3.0, 'stop_buffer': 0.997} | $-12.39 | $-19.07 | $-15.56 | 261 | 37.2% | $-1,040 |
+| EMA 9/20 Crossover | {'fast': 12, 'slow': 20, 'stop_bars': 5} | $-13.58 | $-13.71 | $-12.21 | 197 | 28.4% | $-623 |
+| RSI(2) Reversion | {'entry_level': 5.0, 'exit_level': 70.0, 'stop_pct': 0.02} | $-8.82 | $-11.83 | $-14.21 | 193 | 49.7% | $-652 |
+| News Momentum | {'window_min': 30, 'vol_mult': 1.2, 'target_r': 3.0} | $+23.76 | $+21.03 | $+40.08 | 17 | 41.2% | $+553 |
+| Squeeze Breakout | {'bw_lookback': 12, 'target_r': 1.5} | $-15.34 | $-8.81 | $-9.21 | 142 | 42.3% | $-655 |
+| High-Break ATR Trail | {'window_bars': 12, 'trail_atr_mult': 3.0} | $-18.23 | $-27.81 | $-27.12 | 183 | 44.8% | $-41 |
+| AR Forecast | {'lags': 12, 'horizon': 12, 'threshold': 0.001} | $-10.22 | $-14.78 | $-14.58 | 462 | 43.5% | $-3,864 |
 
 ![Train vs test expectancy](tuning_shrinkage.png)
 
@@ -43,7 +43,7 @@ trading on defaults only.
 | VWAP Pullback | held back | best parameters changed within the last 3 runs |
 | EMA 9/20 Crossover | held back | best parameters changed within the last 3 runs |
 | RSI(2) Reversion | held back | best parameters changed within the last 3 runs |
-| News Momentum | held back | did not beat the defaults on held-out data in all 3 runs |
+| News Momentum | held back | best parameters changed within the last 3 runs |
 | Squeeze Breakout | held back | did not beat the defaults on held-out data in all 3 runs |
 | High-Break ATR Trail | held back | best parameters changed within the last 3 runs |
 | AR Forecast | held back | best parameters changed within the last 3 runs |

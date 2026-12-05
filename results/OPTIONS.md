@@ -1,10 +1,10 @@
 # Option-selling strategies — 40 years of Cboe benchmarks
 
-Generated 2026-10-21 · daily index levels from Cboe (free, `data/cboe/`) ·
+Generated 2026-12-05 · daily index levels from Cboe (free, `data/cboe/`) ·
 benchmark S&P 500 total return (`^SP500TR`), risk-free 13-week T-bill (`^IRX`) · monthly returns,
 **gross of trading costs** (real implementations pay spreads these indexes don't).
 
-**Statistically clear alphas (|t| ≥ 2): Weekly ATM put-write (WPUT) last 10 years (-5.1%, t=-3.04).** Everything else is indistinguishable from its market exposure.
+**Statistically clear alphas (|t| ≥ 2): Weekly ATM put-write (WPUT) last 10 years (-5.3%, t=-3.18).** Everything else is indistinguishable from its market exposure.
 
 The premium these strategies harvest is real: VIX sat above SPX's trailing realised volatility
 in 87% of month-ends. The question is whether harvesting it beats simply owning
@@ -14,32 +14,32 @@ the equivalent amount of stock market — that is what **alpha** measures here.
 
 | strategy | period | from | months | CAGR | max drawdown | beta | alpha/yr | alpha t-stat | Sharpe |
 |---|---|---|---|---|---|---|---|---|---|
-| Monthly ATM put-write (PUT) | full history | 2007-02 | 237 | +7.2% | -33% | 0.60 | -0.1% | -0.04 | 0.56 |
-| Monthly ATM put-write (PUT) | since 2007 | 2007-02 | 237 | +7.2% | -33% | 0.60 | -0.1% | -0.04 | 0.56 |
-| Monthly ATM put-write (PUT) | last 10 years | 2016-10 | 121 | +8.6% | -21% | 0.55 | -0.9% | -0.59 | 0.65 |
-| Weekly ATM put-write (WPUT) | full history | 2006-02 | 249 | +4.8% | -24% | 0.53 | -1.8% | -1.51 | 0.36 |
-| Weekly ATM put-write (WPUT) | since 2007 | 2007-01 | 238 | +4.4% | -24% | 0.53 | -2.1% | -1.63 | 0.33 |
-| Weekly ATM put-write (WPUT) | last 10 years | 2016-10 | 121 | +3.9% | -19% | 0.53 | -5.1% | -3.04 | 0.19 |
-| Covered call (ATM, monthly) (BXM) | full history | 2002-04 | 295 | +6.2% | -36% | 0.63 | -0.8% | -0.77 | 0.46 |
-| Covered call (ATM, monthly) (BXM) | since 2007 | 2007-01 | 238 | +6.1% | -36% | 0.62 | -1.4% | -1.14 | 0.45 |
-| Covered call (ATM, monthly) (BXM) | last 10 years | 2016-10 | 121 | +8.0% | -22% | 0.59 | -1.8% | -1.09 | 0.56 |
-| Covered call (30-delta) (BXMD) | full history | 1988-01 | 465 | +11.0% | -43% | 0.80 | +1.0% | +1.56 | 0.67 |
-| Covered call (30-delta) (BXMD) | since 2007 | 2007-01 | 238 | +8.5% | -43% | 0.80 | -0.6% | -0.64 | 0.58 |
-| Covered call (30-delta) (BXMD) | last 10 years | 2016-10 | 121 | +10.8% | -22% | 0.76 | -1.3% | -1.01 | 0.71 |
-| Iron condor (CNDR) | full history | 1988-01 | 465 | +5.7% | -19% | 0.11 | +1.7% | +1.64 | 0.41 |
-| Iron condor (CNDR) | since 2007 | 2007-01 | 238 | +1.0% | -19% | 0.10 | -1.3% | -0.85 | -0.05 |
-| Iron condor (CNDR) | last 10 years | 2016-10 | 121 | +1.0% | -19% | 0.04 | -1.8% | -0.90 | -0.20 |
-| Protective put (5% OTM) (PPUT) | full history | 1988-01 | 465 | +8.0% | -39% | 0.75 | -1.3% | -1.65 | 0.46 |
-| Protective put (5% OTM) (PPUT) | since 2007 | 2007-01 | 238 | +8.2% | -39% | 0.70 | -0.1% | -0.06 | 0.58 |
-| Protective put (5% OTM) (PPUT) | last 10 years | 2016-10 | 121 | +12.3% | -21% | 0.74 | +0.3% | +0.21 | 0.81 |
+| Monthly ATM put-write (PUT) | full history | 2007-02 | 239 | +6.9% | -33% | 0.60 | -0.1% | -0.07 | 0.54 |
+| Monthly ATM put-write (PUT) | since 2007 | 2007-02 | 239 | +6.9% | -33% | 0.60 | -0.1% | -0.07 | 0.54 |
+| Monthly ATM put-write (PUT) | last 10 years | 2016-12 | 121 | +7.9% | -21% | 0.56 | -1.2% | -0.76 | 0.58 |
+| Weekly ATM put-write (WPUT) | full history | 2006-02 | 251 | +4.6% | -24% | 0.53 | -1.9% | -1.54 | 0.34 |
+| Weekly ATM put-write (WPUT) | since 2007 | 2007-01 | 240 | +4.2% | -24% | 0.53 | -2.1% | -1.66 | 0.31 |
+| Weekly ATM put-write (WPUT) | last 10 years | 2016-12 | 121 | +3.3% | -19% | 0.53 | -5.3% | -3.18 | 0.13 |
+| Covered call (ATM, monthly) (BXM) | full history | 2002-04 | 297 | +5.9% | -36% | 0.63 | -0.9% | -0.85 | 0.44 |
+| Covered call (ATM, monthly) (BXM) | since 2007 | 2007-01 | 240 | +5.7% | -36% | 0.63 | -1.5% | -1.22 | 0.42 |
+| Covered call (ATM, monthly) (BXM) | last 10 years | 2016-12 | 121 | +7.2% | -22% | 0.59 | -2.2% | -1.32 | 0.48 |
+| Covered call (30-delta) (BXMD) | full history | 1988-01 | 467 | +10.8% | -43% | 0.80 | +1.0% | +1.52 | 0.65 |
+| Covered call (30-delta) (BXMD) | since 2007 | 2007-01 | 240 | +8.1% | -43% | 0.80 | -0.6% | -0.69 | 0.55 |
+| Covered call (30-delta) (BXMD) | last 10 years | 2016-12 | 121 | +10.1% | -22% | 0.76 | -1.4% | -1.16 | 0.64 |
+| Iron condor (CNDR) | full history | 1988-01 | 467 | +5.5% | -19% | 0.11 | +1.6% | +1.55 | 0.39 |
+| Iron condor (CNDR) | since 2007 | 2007-01 | 240 | +0.8% | -19% | 0.10 | -1.5% | -0.97 | -0.08 |
+| Iron condor (CNDR) | last 10 years | 2016-12 | 121 | +0.6% | -19% | 0.05 | -2.3% | -1.12 | -0.26 |
+| Protective put (5% OTM) (PPUT) | full history | 1988-01 | 467 | +7.9% | -39% | 0.75 | -1.3% | -1.67 | 0.44 |
+| Protective put (5% OTM) (PPUT) | since 2007 | 2007-01 | 240 | +7.9% | -39% | 0.71 | -0.1% | -0.09 | 0.56 |
+| Protective put (5% OTM) (PPUT) | last 10 years | 2016-12 | 121 | +11.7% | -21% | 0.74 | +0.3% | +0.18 | 0.76 |
 
 For comparison, the S&P 500 itself:
 
 | period | S&P 500 TR CAGR | max drawdown | Sharpe |
 |---|---|---|---|
-| full history | +11.5% | -51% | 0.62 |
-| since 2007 | +11.0% | -51% | 0.66 |
-| last 10 years | +15.3% | -24% | 0.85 |
+| full history | +11.3% | -51% | 0.61 |
+| since 2007 | +10.6% | -51% | 0.63 |
+| last 10 years | +14.5% | -24% | 0.80 |
 
 **alpha/yr** = annual return beyond what the strategy's beta to the S&P 500 explains (CAPM on
 monthly excess returns); |t| ≥ 2 is the usual bar for "not luck". A strategy with beta 0.6 and
@@ -64,8 +64,8 @@ Invested 46% of months.
 
 | strategy | months | CAGR | max drawdown | beta | alpha/yr | alpha t-stat | Sharpe |
 |---|---|---|---|---|---|---|---|
-| Put-write, always (PUT) | 177 | +8.3% | -21% | 0.54 | -0.5% | -0.38 | 0.77 |
-| Put-write only when VRP ≥ its past median | 177 | +4.9% | -21% | 0.31 | -0.7% | -0.45 | 0.48 |
+| Put-write, always (PUT) | 179 | +8.0% | -21% | 0.55 | -0.5% | -0.45 | 0.73 |
+| Put-write only when VRP ≥ its past median | 179 | +4.6% | -21% | 0.31 | -0.8% | -0.56 | 0.43 |
 
 ## What this means for the lab
 
