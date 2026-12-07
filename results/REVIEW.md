@@ -1,12 +1,12 @@
 # Lab review — is anything beating the market?
 
-Generated 2026-12-05 · 1896 settled paper trades over 71 sessions (2026-08-24 → 2026-12-04) · 1896 SPY-adjusted.
+Generated 2026-12-07 · 1897 settled paper trades over 72 sessions (2026-08-24 → 2026-12-07) · 1897 SPY-adjusted.
 
 **SPY-adjusted** = the trade's P&L plus an opposite, beta-weighted SPY position held for the same minutes, minus that hedge's slippage. It removes the market's intraday drift, which raw P&L can't tell apart from skill (in Sep–Oct 2026 SPY fell intraday on 27 of 43 days, so shorts looked profitable and longs looked broken).
 
 ## Decision gate
 
-**Undecided — 16 days to the decision date.** No strategy beats the market yet.
+**Undecided — 14 days to the decision date.** No strategy beats the market yet.
 
 Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-adjusted paper trades and a 95% range entirely above zero keeps running. If none does, the study concludes.
 
@@ -16,7 +16,7 @@ Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-ad
 |---|---|---|---|---|---|
 | orb | 462 | $-1.18 | $-18.60 | $-34.38 to $-3.39 | loses beyond the market |
 | high_break_trail | 337 | $-3.97 | $-22.99 | $-38.14 to $-9.02 | loses beyond the market |
-| vwap_pullback | 332 | $+0.22 | $-15.11 | $-24.51 to $-6.14 | loses beyond the market |
+| vwap_pullback | 333 | $-0.07 | $-15.36 | $-24.87 to $-6.18 | loses beyond the market |
 | ar_forecast | 329 | $-1.81 | $-19.56 | $-30.59 to $-7.93 | loses beyond the market |
 | rsi2_reversion | 224 | $-4.68 | $-17.23 | $-28.05 to $-5.77 | loses beyond the market |
 | ema_crossover | 96 | $-0.72 | $-13.41 | $-28.51 to $+1.67 | no evidence of edge |
@@ -29,7 +29,7 @@ Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-ad
 | side | trades | raw $/trade | SPY-adjusted $/trade | 95% range | verdict |
 |---|---|---|---|---|---|
 | long | 957 | $-21.82 | $-29.91 | $-38.95 to $-21.13 | loses beyond the market |
-| short | 939 | $+17.15 | $-7.78 | $-14.75 to $-0.87 | loses beyond the market |
+| short | 940 | $+17.03 | $-7.87 | $-14.49 to $-0.83 | loses beyond the market |
 
 ## Paper trading, by symbol
 
@@ -41,7 +41,7 @@ Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-ad
 | AMD | 150 | $-16.20 | $-20.93 | $-36.17 to $-6.15 | loses beyond the market |
 | MSTR | 143 | $+3.95 | $-30.67 | $-60.59 to $-0.24 | loses beyond the market |
 | PLTR | 133 | $-21.04 | $-24.23 | $-41.50 to $-6.03 | loses beyond the market |
-| CAT | 112 | $-7.28 | $-38.03 | $-50.24 to $-25.37 | loses beyond the market |
+| CAT | 113 | $-8.05 | $-38.55 | $-51.21 to $-25.49 | loses beyond the market |
 | AMZN | 110 | $-7.84 | $-11.52 | $-26.02 to $+3.47 | no evidence of edge |
 | LLY | 105 | $-0.56 | $+0.54 | $-13.31 to $+14.40 | no evidence of edge |
 | JPM | 104 | $+7.73 | $-4.71 | $-14.67 to $+5.14 | no evidence of edge |
