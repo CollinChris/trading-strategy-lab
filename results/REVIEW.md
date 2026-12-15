@@ -1,6 +1,6 @@
 # Lab review — is anything beating the market?
 
-Generated 2026-12-15 · 2097 settled paper trades over 77 sessions (2026-08-24 → 2026-12-14) · 2097 SPY-adjusted.
+Generated 2026-12-15 · 2098 settled paper trades over 78 sessions (2026-08-24 → 2026-12-15) · 2098 SPY-adjusted.
 
 **SPY-adjusted** = the trade's P&L plus an opposite, beta-weighted SPY position held for the same minutes, minus that hedge's slippage. It removes the market's intraday drift, which raw P&L can't tell apart from skill (in Sep–Oct 2026 SPY fell intraday on 27 of 43 days, so shorts looked profitable and longs looked broken).
 
@@ -15,7 +15,7 @@ Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-ad
 | strategy_base | trades | raw $/trade | SPY-adjusted $/trade | 95% range | verdict |
 |---|---|---|---|---|---|
 | orb | 510 | $-2.30 | $-18.84 | $-33.48 to $-4.22 | loses beyond the market |
-| vwap_pullback | 377 | $-0.40 | $-15.62 | $-23.89 to $-7.46 | loses beyond the market |
+| vwap_pullback | 378 | $-0.07 | $-15.26 | $-23.52 to $-6.83 | loses beyond the market |
 | high_break_trail | 373 | $-3.92 | $-23.43 | $-36.86 to $-10.85 | loses beyond the market |
 | ar_forecast | 355 | $-4.12 | $-21.08 | $-30.88 to $-10.14 | loses beyond the market |
 | rsi2_reversion | 247 | $-4.01 | $-15.20 | $-25.32 to $-4.61 | loses beyond the market |
@@ -28,7 +28,7 @@ Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-ad
 
 | side | trades | raw $/trade | SPY-adjusted $/trade | 95% range | verdict |
 |---|---|---|---|---|---|
-| short | 1073 | $+16.47 | $-9.95 | $-16.06 to $-3.71 | loses beyond the market |
+| short | 1074 | $+16.57 | $-9.83 | $-15.77 to $-3.72 | loses beyond the market |
 | long | 1024 | $-23.83 | $-29.06 | $-37.35 to $-20.49 | loses beyond the market |
 
 ## Paper trading, by symbol
@@ -36,7 +36,7 @@ Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-ad
 | symbol | trades | raw $/trade | SPY-adjusted $/trade | 95% range | verdict |
 |---|---|---|---|---|---|
 | COIN | 283 | $-12.67 | $-46.91 | $-66.81 to $-25.35 | loses beyond the market |
-| NVDA | 270 | $+8.82 | $-17.16 | $-37.08 to $-1.27 | loses beyond the market |
+| NVDA | 271 | $+9.25 | $-16.65 | $-36.89 to $-0.40 | loses beyond the market |
 | TSLA | 251 | $-7.82 | $-23.36 | $-33.16 to $-12.64 | loses beyond the market |
 | AMD | 150 | $-16.20 | $-20.93 | $-36.17 to $-6.15 | loses beyond the market |
 | MSTR | 143 | $+3.95 | $-30.67 | $-60.59 to $-0.24 | loses beyond the market |
