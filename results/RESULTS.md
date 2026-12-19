@@ -1,23 +1,23 @@
 # Backtest results
 
-Generated 2026-12-12 · window **2026-09-18 → 2026-12-11** ·
+Generated 2026-12-19 · window **2026-09-25 → 2026-12-18** ·
 symbols **NVDA, TSLA, COIN, AMZN, JPM, XOM, UNH, WMT, CAT, LLY** · bars **5m** ·
 **$10,000** per trade · slippage **5 bps/side** ·
-**2246 long / 2335 short**, everything flat by 15:55 ET.
+**2221 long / 2366 short**, everything flat by 15:55 ET.
 
 ## Ranking (by win rate)
 
 | strategy | trades | win_rate_pct | avg_win | avg_loss | profit_factor | expectancy | total_pnl | max_drawdown | median_hold_min |
 |---|---|---|---|---|---|---|---|---|---|
-| Gap & Go | 5 | 80.0 | 158.14 | -58.27 | 10.86 | 114.86 | 574.28 | -58.27 | 345.0 |
-| News Momentum | 36 | 50.0 | 87.95 | -46.6 | 1.89 | 20.67 | 744.28 | -197.74 | 75.0 |
-| RSI(2) Reversion | 1095 | 41.6 | 14.08 | -21.42 | 0.47 | -6.64 | -7269.9 | -7355.07 | 15.0 |
-| Opening Range Breakout | 503 | 41.6 | 121.38 | -105.77 | 0.82 | -11.38 | -5725.74 | -6860.06 | 340.0 |
-| AR Forecast | 802 | 41.1 | 34.37 | -38.96 | 0.62 | -8.79 | -7047.64 | -7185.89 | 25.0 |
-| High-Break ATR Trail | 455 | 37.1 | 87.47 | -65.32 | 0.79 | -8.57 | -3898.28 | -5822.03 | 175.0 |
-| VWAP Pullback | 697 | 37.0 | 81.7 | -61.27 | 0.78 | -8.35 | -5818.79 | -5765.7 | 120.0 |
-| Squeeze Breakout | 395 | 34.2 | 52.85 | -41.18 | 0.67 | -9.04 | -3572.34 | -4122.91 | 55.0 |
-| EMA 9/20 Crossover | 593 | 25.6 | 68.4 | -36.86 | 0.64 | -9.88 | -5856.82 | -6325.59 | 60.0 |
+| Gap & Go | 6 | 83.3 | 142.62 | -58.27 | 12.24 | 109.14 | 654.82 | -58.27 | 345.0 |
+| News Momentum | 37 | 48.6 | 83.81 | -47.96 | 1.66 | 16.14 | 597.29 | -281.6 | 75.0 |
+| Opening Range Breakout | 502 | 43.0 | 123.09 | -107.05 | 0.87 | -8.03 | -4029.54 | -5797.14 | 340.0 |
+| AR Forecast | 809 | 42.6 | 33.8 | -39.14 | 0.64 | -8.03 | -6497.73 | -6599.72 | 25.0 |
+| RSI(2) Reversion | 1112 | 41.2 | 14.29 | -22.43 | 0.45 | -7.31 | -8126.8 | -8175.51 | 15.0 |
+| VWAP Pullback | 692 | 38.9 | 85.47 | -61.36 | 0.89 | -4.28 | -2964.13 | -4825.84 | 120.0 |
+| High-Break ATR Trail | 462 | 37.7 | 87.66 | -65.06 | 0.81 | -7.54 | -3484.02 | -5190.11 | 180.0 |
+| Squeeze Breakout | 394 | 34.8 | 53.34 | -41.64 | 0.68 | -8.61 | -3393.16 | -3769.24 | 55.0 |
+| EMA 9/20 Crossover | 573 | 26.5 | 70.49 | -37.26 | 0.68 | -8.67 | -4969.72 | -5342.55 | 60.0 |
 
 Win rate alone doesn't pay — a high-win-rate strategy with avg losses larger than
 avg wins can still lose money. Read it together with **profit_factor** (gross
@@ -29,15 +29,15 @@ wins / gross losses, >1 is profitable) and **expectancy** (avg $ per trade).
 
 | strategy | eod | signal | stop | target |
 |---|---|---|---|---|
-| AR Forecast | 0.0 | 91.9 | 8.1 | 0.0 |
-| EMA 9/20 Crossover | 24.6 | 55.8 | 19.6 | 0.0 |
+| AR Forecast | 0.2 | 91.7 | 8.0 | 0.0 |
+| EMA 9/20 Crossover | 26.0 | 56.5 | 17.5 | 0.0 |
 | Gap & Go | 100.0 | 0.0 | 0.0 | 0.0 |
-| High-Break ATR Trail | 36.0 | 0.0 | 64.0 | 0.0 |
-| News Momentum | 47.2 | 0.0 | 33.3 | 19.4 |
-| Opening Range Breakout | 73.4 | 0.0 | 22.9 | 3.8 |
-| RSI(2) Reversion | 0.8 | 95.3 | 3.9 | 0.0 |
-| Squeeze Breakout | 29.1 | 0.0 | 55.4 | 15.4 |
-| VWAP Pullback | 34.9 | 0.0 | 48.6 | 16.5 |
+| High-Break ATR Trail | 36.6 | 0.0 | 63.4 | 0.0 |
+| News Momentum | 45.9 | 0.0 | 35.1 | 18.9 |
+| Opening Range Breakout | 73.3 | 0.0 | 22.3 | 4.4 |
+| RSI(2) Reversion | 0.7 | 94.9 | 4.4 | 0.0 |
+| Squeeze Breakout | 29.2 | 0.0 | 55.1 | 15.7 |
+| VWAP Pullback | 35.3 | 0.0 | 47.5 | 17.2 |
 
 `stop` = protective stop hit · `target` = fixed take-profit hit ·
 `signal` = strategy's own exit rule · `eod` = flattened at the session cutoff.
@@ -46,15 +46,15 @@ wins / gross losses, >1 is profitable) and **expectancy** (avg $ per trade).
 
 | strategy | long trades | long exp./trade | short trades | short exp./trade |
 |---|---|---|---|---|
-| Gap & Go | 2 | $+119.16 | 3 | $+111.99 |
-| Opening Range Breakout | 257 | $-31.11 | 246 | $+9.22 |
-| VWAP Pullback | 341 | $-15.37 | 356 | $-1.62 |
-| EMA 9/20 Crossover | 305 | $-13.27 | 288 | $-6.28 |
-| RSI(2) Reversion | 544 | $-8.13 | 551 | $-5.17 |
-| News Momentum | 19 | $-1.84 | 17 | $+45.83 |
-| Squeeze Breakout | 189 | $-16.15 | 206 | $-2.52 |
-| High-Break ATR Trail | 216 | $-15.73 | 239 | $-2.09 |
-| AR Forecast | 373 | $-7.07 | 429 | $-10.28 |
+| Gap & Go | 3 | $+106.28 | 3 | $+111.99 |
+| Opening Range Breakout | 257 | $-29.31 | 245 | $+14.29 |
+| VWAP Pullback | 334 | $-12.35 | 358 | $+3.24 |
+| EMA 9/20 Crossover | 294 | $-12.34 | 279 | $-4.81 |
+| RSI(2) Reversion | 556 | $-8.23 | 556 | $-6.39 |
+| News Momentum | 20 | $-1.11 | 17 | $+36.44 |
+| Squeeze Breakout | 182 | $-17.50 | 212 | $-0.98 |
+| High-Break ATR Trail | 219 | $-15.08 | 243 | $-0.74 |
+| AR Forecast | 356 | $-5.97 | 453 | $-9.65 |
 
 Each side read as its own book. The walk-forward version of this question — with
 the live long-gate policy scored against random selection — is in REGIME.md.
