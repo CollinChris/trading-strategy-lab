@@ -1,6 +1,6 @@
 # Lab review — is anything beating the market?
 
-Generated 2026-12-23 · 2303 settled paper trades over 84 sessions (2026-08-24 → 2026-12-23) · 2303 SPY-adjusted.
+Generated 2026-12-23 · 2324 settled paper trades over 84 sessions (2026-08-24 → 2026-12-23) · 2324 SPY-adjusted.
 
 **SPY-adjusted** = the trade's P&L plus an opposite, beta-weighted SPY position held for the same minutes, minus that hedge's slippage. It removes the market's intraday drift, which raw P&L can't tell apart from skill (in Sep–Oct 2026 SPY fell intraday on 27 of 43 days, so shorts looked profitable and longs looked broken).
 
@@ -14,12 +14,12 @@ Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-ad
 
 | strategy_base | trades | raw $/trade | SPY-adjusted $/trade | 95% range | verdict |
 |---|---|---|---|---|---|
-| orb | 562 | $-2.45 | $-19.07 | $-32.85 to $-5.70 | loses beyond the market |
-| vwap_pullback | 425 | $+2.41 | $-13.38 | $-21.13 to $-5.54 | loses beyond the market |
-| high_break_trail | 410 | $-5.40 | $-22.98 | $-35.11 to $-10.92 | loses beyond the market |
-| ar_forecast | 379 | $-3.79 | $-20.79 | $-30.69 to $-10.89 | loses beyond the market |
-| rsi2_reversion | 276 | $-2.48 | $-12.45 | $-21.67 to $-2.84 | loses beyond the market |
-| ema_crossover | 116 | $-2.55 | $-14.62 | $-27.63 to $-1.58 | loses beyond the market |
+| orb | 567 | $-2.47 | $-18.93 | $-32.10 to $-5.67 | loses beyond the market |
+| vwap_pullback | 427 | $+2.33 | $-13.42 | $-21.09 to $-5.91 | loses beyond the market |
+| high_break_trail | 415 | $-4.98 | $-22.67 | $-34.51 to $-10.90 | loses beyond the market |
+| ar_forecast | 380 | $-3.03 | $-20.29 | $-29.82 to $-9.82 | loses beyond the market |
+| rsi2_reversion | 283 | $-1.06 | $-11.45 | $-20.68 to $-1.73 | loses beyond the market |
+| ema_crossover | 117 | $-2.68 | $-14.63 | $-27.93 to $-1.59 | loses beyond the market |
 | squeeze_breakout | 83 | $-4.20 | $-5.64 | $-19.90 to $+8.14 | no evidence of edge |
 | news_momentum | 36 | $-44.40 | $-54.85 | $-146.61 to $+14.50 | no evidence of edge |
 | gap_and_go | 16 | $+58.79 | $-46.96 | $-102.57 to $+13.39 | too few trades |
@@ -28,25 +28,25 @@ Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-ad
 
 | side | trades | raw $/trade | SPY-adjusted $/trade | 95% range | verdict |
 |---|---|---|---|---|---|
-| short | 1168 | $+13.93 | $-9.37 | $-15.01 to $-3.24 | loses beyond the market |
-| long | 1135 | $-19.62 | $-27.39 | $-35.13 to $-19.99 | loses beyond the market |
+| short | 1173 | $+13.69 | $-9.39 | $-15.39 to $-3.07 | loses beyond the market |
+| long | 1151 | $-18.51 | $-26.69 | $-34.39 to $-19.26 | loses beyond the market |
 
 ## Paper trading, by symbol
 
 | symbol | trades | raw $/trade | SPY-adjusted $/trade | 95% range | verdict |
 |---|---|---|---|---|---|
-| COIN | 305 | $-13.81 | $-46.44 | $-65.78 to $-26.28 | loses beyond the market |
-| NVDA | 293 | $+11.11 | $-13.33 | $-31.52 to $+1.98 | no evidence of edge |
-| TSLA | 274 | $-7.93 | $-23.11 | $-32.86 to $-12.59 | loses beyond the market |
-| AMZN | 154 | $-3.49 | $-13.13 | $-24.39 to $-2.48 | loses beyond the market |
-| CAT | 154 | $-7.17 | $-30.73 | $-41.08 to $-20.23 | loses beyond the market |
-| AMD | 150 | $-16.20 | $-20.93 | $-35.71 to $-5.79 | loses beyond the market |
-| JPM | 150 | $+6.84 | $-8.55 | $-16.59 to $+0.11 | no evidence of edge |
+| COIN | 307 | $-13.14 | $-45.99 | $-66.31 to $-26.01 | loses beyond the market |
+| NVDA | 295 | $+13.02 | $-12.02 | $-30.15 to $+2.99 | no evidence of edge |
+| TSLA | 276 | $-7.83 | $-23.05 | $-33.05 to $-13.04 | loses beyond the market |
+| CAT | 157 | $-5.29 | $-29.11 | $-39.77 to $-18.23 | loses beyond the market |
+| AMZN | 156 | $-4.30 | $-12.92 | $-23.28 to $-2.14 | loses beyond the market |
+| JPM | 152 | $+6.86 | $-8.48 | $-16.50 to $-0.09 | loses beyond the market |
+| AMD | 150 | $-16.20 | $-20.93 | $-35.75 to $-5.56 | loses beyond the market |
 | MSTR | 143 | $+3.95 | $-30.67 | $-61.72 to $-0.79 | loses beyond the market |
-| UNH | 140 | $+14.31 | $+6.79 | $-13.05 to $+28.82 | no evidence of edge |
-| LLY | 137 | $-5.09 | $-5.14 | $-16.31 to $+6.11 | no evidence of edge |
-| WMT | 136 | $-6.00 | $-7.02 | $-19.03 to $+4.77 | no evidence of edge |
-| XOM | 134 | $+14.38 | $+13.89 | $+3.56 to $+24.91 | **beats the market** |
+| UNH | 141 | $+13.74 | $+6.17 | $-14.21 to $+28.09 | no evidence of edge |
+| WMT | 139 | $-6.47 | $-7.39 | $-19.13 to $+4.50 | no evidence of edge |
+| LLY | 138 | $-5.10 | $-5.31 | $-16.28 to $+5.94 | no evidence of edge |
+| XOM | 137 | $+13.88 | $+13.19 | $+2.84 to $+24.09 | **beats the market** |
 | PLTR | 133 | $-21.04 | $-24.23 | $-40.86 to $-6.61 | loses beyond the market |
 
 ## Backtest (60-day window), by strategy
@@ -69,7 +69,7 @@ ORB was the lab's best raw performer. Hedged against SPY, does anything remain?
 
 | book | trades | SPY-adjusted $/trade | 95% range | verdict |
 |---|---|---|---|---|
-| ORB, paper | 562 | $-19.07 | $-32.53 to $-5.70 | loses beyond the market |
+| ORB, paper | 567 | $-18.93 | $-31.85 to $-5.45 | loses beyond the market |
 | ORB, backtest | 502 | $-20.38 | $-30.68 to $-9.55 | loses beyond the market |
 
 ## How to read this
