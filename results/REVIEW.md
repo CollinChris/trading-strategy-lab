@@ -1,6 +1,6 @@
 # Lab review — is anything beating the market?
 
-Generated 2026-12-22 · 2290 settled paper trades over 83 sessions (2026-08-24 → 2026-12-22) · 2290 SPY-adjusted.
+Generated 2026-12-23 · 2290 settled paper trades over 83 sessions (2026-08-24 → 2026-12-22) · 2290 SPY-adjusted.
 
 **SPY-adjusted** = the trade's P&L plus an opposite, beta-weighted SPY position held for the same minutes, minus that hedge's slippage. It removes the market's intraday drift, which raw P&L can't tell apart from skill (in Sep–Oct 2026 SPY fell intraday on 27 of 43 days, so shorts looked profitable and longs looked broken).
 
