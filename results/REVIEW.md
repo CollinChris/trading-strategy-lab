@@ -1,6 +1,6 @@
 # Lab review — is anything beating the market?
 
-Generated 2026-12-26 · 2353 settled paper trades over 85 sessions (2026-08-24 → 2026-12-24) · 2353 SPY-adjusted.
+Generated 2026-12-28 · 2354 settled paper trades over 86 sessions (2026-08-24 → 2026-12-28) · 2354 SPY-adjusted.
 
 **SPY-adjusted** = the trade's P&L plus an opposite, beta-weighted SPY position held for the same minutes, minus that hedge's slippage. It removes the market's intraday drift, which raw P&L can't tell apart from skill (in Sep–Oct 2026 SPY fell intraday on 27 of 43 days, so shorts looked profitable and longs looked broken).
 
@@ -20,7 +20,7 @@ Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-ad
 | ar_forecast | 382 | $-3.17 | $-20.28 | $-29.88 to $-10.26 | loses beyond the market |
 | rsi2_reversion | 284 | $-1.03 | $-11.39 | $-20.93 to $-1.75 | loses beyond the market |
 | ema_crossover | 117 | $-2.68 | $-14.63 | $-27.93 to $-1.59 | loses beyond the market |
-| squeeze_breakout | 83 | $-4.20 | $-5.64 | $-19.90 to $+8.14 | no evidence of edge |
+| squeeze_breakout | 84 | $-4.69 | $-5.96 | $-20.01 to $+7.97 | no evidence of edge |
 | news_momentum | 37 | $-45.07 | $-56.20 | $-144.02 to $+10.10 | no evidence of edge |
 | gap_and_go | 17 | $+55.59 | $-44.13 | $-95.41 to $+11.79 | too few trades |
 
@@ -29,7 +29,7 @@ Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-ad
 | side | trades | raw $/trade | SPY-adjusted $/trade | 95% range | verdict |
 |---|---|---|---|---|---|
 | short | 1178 | $+13.65 | $-9.35 | $-15.28 to $-3.31 | loses beyond the market |
-| long | 1175 | $-18.38 | $-26.44 | $-33.85 to $-18.96 | loses beyond the market |
+| long | 1176 | $-18.40 | $-26.45 | $-33.78 to $-19.07 | loses beyond the market |
 
 ## Paper trading, by symbol
 
@@ -44,8 +44,8 @@ Rule, set 2026-10-21: by **2026-12-21**, a strategy that has at least 100 SPY-ad
 | AMD | 150 | $-16.20 | $-20.93 | $-35.75 to $-5.56 | loses beyond the market |
 | UNH | 144 | $+13.55 | $+6.09 | $-13.33 to $+27.50 | no evidence of edge |
 | MSTR | 143 | $+3.95 | $-30.67 | $-59.49 to $+0.81 | no evidence of edge |
-| WMT | 142 | $-5.99 | $-6.89 | $-18.76 to $+4.64 | no evidence of edge |
-| LLY | 141 | $-5.12 | $-5.33 | $-16.15 to $+6.39 | no evidence of edge |
+| LLY | 142 | $-5.40 | $-5.52 | $-15.99 to $+5.72 | no evidence of edge |
+| WMT | 142 | $-5.99 | $-6.89 | $-18.02 to $+4.89 | no evidence of edge |
 | XOM | 139 | $+13.39 | $+12.70 | $+2.27 to $+23.20 | **beats the market** |
 | PLTR | 133 | $-21.04 | $-24.23 | $-40.86 to $-6.61 | loses beyond the market |
 
